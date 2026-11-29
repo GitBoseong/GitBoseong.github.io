@@ -541,6 +541,12 @@ html[data-theme="light"] .theme-icon-moon {
   letter-spacing: -0.025em;
 }
 
+.section-heading-label {
+  order: 1;
+  color: var(--text-faint);
+  font-size: 12px;
+}
+
 .subsection-heading {
   display: flex;
   justify-content: space-between;
